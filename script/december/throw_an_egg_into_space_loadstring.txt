@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/justicript/justiplay/main/script/december/throw_an_egg_into_space_autofarm.obf.luau"))()

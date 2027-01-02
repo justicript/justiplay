@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://gitlab.com/hoh0hub/hohohub/-/raw/main/script/december/roburbia_mod_core.obf.luau"))()

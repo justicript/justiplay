@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/justicript/justiplay/main/script/december/roburbia_autofarm.obf.luau"))()

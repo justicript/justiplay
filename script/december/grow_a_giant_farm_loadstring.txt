@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/justicript/justiplay/main/script/december/grow_a_giant_farm_autofarm.obf.luau"))()

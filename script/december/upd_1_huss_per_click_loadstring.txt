@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/justicript/justiplay/main/script/december/upd_1_huss_per_click_autofarm.obf.luau"))()

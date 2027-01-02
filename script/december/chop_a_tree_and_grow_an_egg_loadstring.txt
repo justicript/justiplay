@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/justicript/justiplay/main/script/december/chop_a_tree_and_grow_an_egg_autofarm.obf.luau"))()

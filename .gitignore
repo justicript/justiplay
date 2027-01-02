@@ -1,0 +1,13 @@
+# secrets / env
+.env
+*.env
+
+# local editor / OS noise
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# build scratch
+*.log
+*.tmp
